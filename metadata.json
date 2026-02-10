@@ -1,0 +1,5 @@
+{
+  "name": "Subaru Wiper Selector",
+  "description": "A mobile-first wiper blade lookup tool matching specific vehicle models and years to parts.",
+  "requestFramePermissions": []
+}
